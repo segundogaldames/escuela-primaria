@@ -11,7 +11,13 @@
                     <span class="ms-3">Dashboard</span>
                 </a>
             </li>
-
+            <li>
+                <a href="{{ route('roles.index') }}"
+                    class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
+                    <x-heroicon-o-users class="h-6 w-6 text-gray-800"></x-heroicon-o-users>
+                    <span class="flex-1 ms-3 whitespace-nowrap">Roles</span>
+                </a>
+            </li>
             <li>
                 <a href="#"
                     class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
