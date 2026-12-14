@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\RoleController;
+use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -17,4 +18,8 @@ Route::middleware([
     })->name('dashboard');
 });
 
+Route::patch('/users/{id}/restore', [UserController::class, 'restore'])->middleware('auth')
+    ->name('users.restore');
+
 Route::resource('roles', RoleController::class)->middleware('auth')->names('roles');
+Route::resource('users', UserController::class)->middleware('auth')->names('users');

@@ -15,27 +15,28 @@
 
 
                 <div
-                    class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default py-2 px-4">
-                    <table>
-                        <tr>
-                            <th>Id:</th>
-                            <td> {{ $role->id }} </td>
+                    class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default py-2 px-4 mb-4">
+                    <table class="w-full text-sm text-left rtl:text-right text-body">
+                        <tr class="bg-neutral-primary-soft border-b border-default hover:bg-gray-200">
+                            <th scope="col" class="px-6 py-4 font-medium text-heading whitespace-nowrap">Id:</th>
+                            <td scope="col"> {{ $role->id }} </td>
                         </tr>
-                        <tr>
-                            <th>Nombre:</th>
-                            <td> {{ $role->name }} </td>
+                        <tr class="bg-neutral-primary-soft border-b border-default hover:bg-gray-200">
+                            <th scope="col" class="px-6 py-4 font-medium text-heading whitespace-nowrap">Nombre:</th>
+                            <td scope="col"> {{ $role->name }} </td>
                         </tr>
-                        <tr>
-                            <th>Creado:</th>
-                            <td> {{ $role->created_at->format('d-m-Y H:i:s') }} </td>
+                        <tr class="bg-neutral-primary-soft border-b border-default hover:bg-gray-200">
+                            <th scope="col" class="px-6 py-4 font-medium text-heading whitespace-nowrap">Creado:</th>
+                            <td scope="col"> {{ $role->created_at->format('d-m-Y H:i:s') }} </td>
                         </tr>
-                        <tr>
-                            <th>Actualizado:</th>
-                            <td> {{ $role->updated_at->format('d-m-Y H:i:s') }} </td>
+                        <tr class="bg-neutral-primary-soft border-b border-default hover:bg-gray-200">
+                            <th scope="col" class="px-6 py-4 font-medium text-heading whitespace-nowrap">Actualizado:</th>
+                            <td scope="col"> {{ $role->updated_at->format('d-m-Y H:i:s') }} </td>
                         </tr>
                     </table>
                 </div>
 
+                <x-nav-link href="{{ route(('roles.index')) }}" class="font-medium text-white py-1 px-4 rounded-md !bg-blue-700 hover:!bg-blue-600 hover:text-white">Volver</x-nav-link>
             </div>
         </div>
     </div>

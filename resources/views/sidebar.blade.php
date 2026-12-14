@@ -19,7 +19,7 @@
                 </a>
             </li>
             <li>
-                <a href="#"
+                <a href="{{ route('users.index') }}"
                     class="flex items-center px-2 py-1.5 text-body rounded-base hover:bg-neutral-tertiary hover:text-fg-brand group">
                     <x-heroicon-o-users class="h-6 w-6 text-gray-800"></x-heroicon-o-users>
                     <span class="flex-1 ms-3 whitespace-nowrap">Users</span>

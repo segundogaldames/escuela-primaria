@@ -18,15 +18,9 @@
                     class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default py-2 px-4">
                     <form action="{{ route('roles.store') }}" method="post">
                         @csrf
-                        <div class="mb-5">
-                            <x-label for="name" class="">Rol</x-label>
-                            <x-input type="text" id="name" name="name" class="w-full"
-                                placeholder="Nombre del rol" />
-                            @error('name')
-                                <p class="text-red-700 text-sm mt-2">{{ $message }}</p>
-                            @enderror
-                        </div>
+                        @include('roles._form')
                         <x-button type="submit">Guardar</x-button>
+                        <x-nav-link href="{{ route(('roles.index')) }}" class="font-medium text-white h-9 py-1 px-4 rounded-md !bg-blue-700 hover:!bg-blue-600 hover:text-white">Volver</x-nav-link>
                     </form>
                 </div>
 

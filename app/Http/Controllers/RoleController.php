@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Validation\Rule;
 use Spatie\Permission\Models\Role;
 
 class RoleController extends Controller
@@ -64,9 +65,15 @@ class RoleController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, string $id)
+    public function update(Request $request, Role $role)
     {
-        //
+        $validated = $request->validate([
+            'name' => ['required', 'string', 'min:3', 'max:255', Rule::unique('roles', 'name')->ignore($role->id)]
+        ]);
+
+        $role->update($validated);
+
+        return redirect()->route('roles.index')->with('success', 'El rol se ha modificado correctamente');
     }
 
     /**

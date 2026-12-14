@@ -36,7 +36,7 @@
                         <tbody>
                             @foreach ($roles as $role)
                                 <tr
-                                    class="bg-neutral-primary-soft border-b border-default hover:bg-neutral-secondary-medium">
+                                    class="bg-neutral-primary-soft border-b border-default hover:bg-gray-200">
                                     <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
                                         {{ $role->id }}
                                     </th>
@@ -48,6 +48,11 @@
                                         <x-nav-link href="{{ route('roles.show', $role) }}"
                                             class="font-medium text-white !bg-green-700 hover:!bg-green-600 py-1 px-4 rounded-md">
                                             <x-heroicon-o-eye class="h-6 w-6 text-white"></x-heroicon-o-eye>
+
+                                        </x-nav-link>
+                                        <x-nav-link href="{{ route('roles.edit', $role) }}"
+                                            class="font-medium text-white !bg-amber-500 hover:!bg-amber-400 py-1 px-4 rounded-md">
+                                            <x-heroicon-o-pencil-square class="h-6 w-6 text-white"></x-heroicon-o-pencil-square>
 
                                         </x-nav-link>
                                     </td>
